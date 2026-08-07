@@ -21,7 +21,7 @@ import ConserjeMedidoresPage from '@pages/ConserjeMedidoresPage'
 import ConserjeReservationsPage from '@pages/ConserjeReservationsPage'
 
 import SuperAdminDashboardPage from '@pages/SuperAdminDashboardPage'
-import SuperAdminUsersPage from '@pages/SuperAdminUsersPage'
+import SuperAdminManageUsers from '@pages/SuperAdminManageUsers'
 
 import UnauthorizedPage from '@pages/UnauthorizedPage'
 
@@ -85,7 +85,7 @@ const AppRouter = () => {
       <Route element={<ProtectedRoute allowedRoles={[USER_ROLES.superadmin]} />}>
         <Route path={APP_ROUTES.superadminDashboard} element={<SuperAdminDashboardPage />} />
         <Route path={APP_ROUTES.superadminReservations} element={<SuperAdminReservationsPage />} />
-        <Route path={APP_ROUTES.superadminUsers} element={<SuperAdminUsersPage />} />
+        <Route path={APP_ROUTES.superadminManageUsers} element={<SuperAdminManageUsers />} /> 
         <Route path={APP_ROUTES.superadminCondominiums} element={<SuperAdminCondominiumsPage />} />
         <Route path={APP_ROUTES.superadminPayments} element={<SuperAdminPaymentsPage />} />
       </Route>
