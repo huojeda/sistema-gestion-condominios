@@ -1,9 +1,28 @@
+import { Link } from 'react-router-dom';
 import logo from '../../../assets/logo_app_portafolio.png';
 
 const AuthLayout = ({ title, subtitle, children, footer }) => {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-stone-100 via-stone-50 to-amber-50 px-4 py-10">
-      <div className="mx-auto grid w-full max-w-6xl items-center gap-8 lg:grid-cols-[1.15fr_0.85fr]">
+    <div className="relative min-h-screen bg-gradient-to-b from-stone-100 via-stone-50 to-amber-50 px-4 py-10">
+      
+      <div className="absolute left-4 top-4 lg:left-8 lg:top-8">
+        <Link 
+          to="/" 
+          className="group flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-semibold text-stone-500 transition-colors hover:bg-stone-200/50 hover:text-amber-700"
+        >
+          <svg 
+            className="h-4 w-4 transition-transform group-hover:-translate-x-1" 
+            fill="none" 
+            viewBox="0 0 24 24" 
+            stroke="currentColor"
+          >
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+          </svg>
+          Volver al inicio
+        </Link>
+      </div>
+
+      <div className="mx-auto grid w-full max-w-6xl items-center gap-8 lg:grid-cols-[1.15fr_0.85fr] pt-8 lg:pt-0">
         <section className="hidden lg:block animate-fade-in-up">
           <div className="surface-panel-soft p-9">
             <span className="status-chip border-amber-200 bg-amber-100 text-amber-800">Sistema SGC</span>
@@ -44,4 +63,4 @@ const AuthLayout = ({ title, subtitle, children, footer }) => {
   )
 }
 
-export default AuthLayout
+export default AuthLayout;
