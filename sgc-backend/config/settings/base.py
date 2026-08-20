@@ -119,16 +119,18 @@ SIMPLE_JWT = {
     'AUTH_HEADER_TYPES': ('Bearer',),
 }
 
-CORS_ALLOWED_ORIGINS = env_list(
-    'DJANGO_CORS_ALLOWED_ORIGINS',
-    'http://localhost:5173,http://127.0.0.1:5173,https://sistema-gestion-condominios.vercel.app'
-)
+#CORS_ALLOWED_ORIGINS = env_list(
+#    'DJANGO_CORS_ALLOWED_ORIGINS',
+#    'http://localhost:5173,http://127.0.0.1:5173,https://sistema-gestion-condominios.vercel.app'
+#)
 
 CSRF_TRUSTED_ORIGINS = env_list(
     'DJANGO_CSRF_TRUSTED_ORIGINS',
     'http://localhost:5173,http://127.0.0.1:5173,https://sistema-gestion-condominios.vercel.app'
 )
 
-CORS_ALLOW_CREDENTIALS = True
+#CORS_ALLOW_CREDENTIALS = True
+
+CORS_ALLOW_ALL_ORIGINS = True
 
 SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
