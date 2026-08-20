@@ -6,9 +6,9 @@ export const USER_ROLES = {
 }
 
 export const AUTH_ENDPOINTS = {
-  register: '/v1/auth/register',
-  login: '/v1/auth/login',
-  refresh: '/v1/auth/token/refresh',
+  register: '/v1/auth/register/',
+  login: '/v1/auth/login/',
+  refresh: '/v1/auth/token/refresh/',
 }
 
 export const USER_ENDPOINTS = {
