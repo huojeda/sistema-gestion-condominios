@@ -89,7 +89,7 @@ const WelcomePage = () => {
                         <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
                         <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
                       </span>
-                      Disponible para trabajar en cualquier ciudad del pais.
+                      Disponible para traslado a trabajar en cualquier ciudad del pais.
                     </span>
                   </div>
 
@@ -206,7 +206,7 @@ const WelcomePage = () => {
                 <p className="mb-4 text-sm text-stone-500">Acceso total, configuración de condominios y maestros.</p>
                 <div className="rounded-lg bg-stone-50 p-3 border border-stone-100">
                   <span className="block text-xs font-semibold text-stone-400 mb-1">Email</span>
-                  <span className="font-mono text-sm font-semibold text-stone-700 break-all">superadmin@sgc.cl</span>
+                  <span className="font-mono text-sm font-semibold text-stone-700 break-all">no disponible por seguridad</span>
                 </div>
               </div>
 
